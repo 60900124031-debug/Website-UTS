@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Pendaftaran</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    Formulir Pendaftaran
+</header>
+
+<div class="my-container">
+
+<section class="main">
+    <h2 class="judul">Identitas</h2>
+
+    <form action="proses.php" method="post">
+
+        <div class="form-group">
+            <label for="foto">Foto</label>
+            <div class="input">
+                <input type="file" id="foto" name="foto">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="nama">Nama</label>
+            <div class="input">
+                <input type="text" id="nama" name="nama">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Jenis Kelamin</label><br>
+            <input type="radio" name="jk" value="L"> Laki-laki
+            <input type="radio" name="jk" value="P"> Perempuan
+        </div>
+
+        <div class="form-group">
+            <label for="tempat">Tempat Lahir</label>
+            <div class="input">
+                <input type="text" id="tempat" name="tempat">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="tanggal">Tanggal Lahir</label>
+            <div class="input">
+                <input type="date" id="tanggal" name="tanggal">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="alamat">Alamat</label>
+            <div class="input">
+                <input type="text" id="alamat" name="alamat">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="asalsekolah">Asal Sekolah</label>
+            <div class="input">
+                <input type="text" id="asalsekolah" name="asalsekolah">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="nisn">Nisn</label>
+            <div class="input">
+                <input type="text" id="nisn" name="nisn">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <h2 class="judul">Data Orang Tua/Wali</h2>
+        </div>
+
+        <!-- AYAH -->
+        <div class="form-group">
+            <h3>Ayah</h3>
+        </div>
+        
+        <div class="form-group">
+            <label for="nama_ayah">Nama Ayah</label>
+            <div class="input">
+                <input type="text" id="nama_ayah" name="nama_ayah">
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="pekerjaan_ayah">Pekerjaan Ayah</label>
+            <div class="input">
+                <input type="text" id="pekerjaan_ayah" name="pekerjaan_ayah">
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="pendidikan_ayah">Pendidikan Terakhir Ayah</label>
+            <div class="input">
+                <select id="pendidikan_ayah" name="pendidikan_ayah">
+                    <option value="">-- Pilih --</option>
+                    <option value="SD">SD</option>
+                    <option value="SMP">SMP</option>
+                    <option value="SMA">SMA/SMK</option>
+                    <option value="D3">D3</option>
+                    <option value="S1">S1</option>
+                    <option value="S2">S2</option>
+                    <option value="S3">S3</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="no_hp_ayah">No. HP Ayah</label>
+            <div class="input">
+                <input type="tel" id="no_hp_ayah" name="no_hp_ayah">
+            </div>
+        </div>
+
+        <!-- IBU -->
+        <div class="form-group">
+            <h3>Ibu</h3>
+        </div>
+        
+        <div class="form-group">
+            <label for="nama_ibu">Nama Ibu</label>
+            <div class="input">
+                <input type="text" id="nama_ibu" name="nama_ibu">
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="pekerjaan_ibu">Pekerjaan Ibu</label>
+            <div class="input">
+                <input type="text" id="pekerjaan_ibu" name="pekerjaan_ibu">
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="pendidikan_ibu">Pendidikan Terakhir Ibu</label>
+            <div class="input">
+                <select id="pendidikan_ibu" name="pendidikan_ibu">
+                    <option value="">-- Pilih --</option>
+                    <option value="SD">SD</option>
+                    <option value="SMP">SMP</option>
+                    <option value="SMA">SMA/SMK</option>
+                    <option value="D3">D3</option>
+                    <option value="S1">S1</option>
+                    <option value="S2">S2</option>
+                    <option value="S3">S3</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="no_hp_ibu">No. HP Ibu</label>
+            <div class="input">
+                <input type="tel" id="no_hp_ibu" name="no_hp_ibu">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <h3>Wali</h3>
+        </div>
+        
+        <div class="form-group">
+            <label for="nama_wali">Nama Wali</label>
+            <div class="input">
+                <input type="text" id="nama_wali" name="nama_wali">
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="pekerjaan_wali">Pekerjaan Wali</label>
+            <div class="input">
+                <input type="text" id="pekerjaan_wali" name="pekerjaan_wali">
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="pendidikan_wali">Pendidikan Terakhir Wali</label>
+            <div class="input">
+                <select id="pendidikan_wali" name="pendidikan_wali">
+                    <option value="">-- Pilih --</option>
+                    <option value="SD">SD</option>
+                    <option value="SMP">SMP</option>
+                    <option value="SMA">SMA/SMK</option>
+                    <option value="D3">D3</option>
+                    <option value="S1">S1</option>
+                    <option value="S2">S2</option>
+                    <option value="S3">S3</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="no_hp_wali">No. HP Wali</label>
+            <div class="input">
+                <input type="tel" id="no_hp_wali" name="no_hp_wali">
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="penghasilan_ortu">Penghasilan Orang Tua (per bulan)</label>
+            <div class="input">
+                <select id="penghasilan_ortu" name="penghasilan_ortu">
+                    <option value="">-- Pilih --</option>
+                    <option value="1jt">&lt; Rp 1.000.000</option>
+                    <option value="1-3jt">Rp 1.000.000 - Rp 3.000.000</option>
+                    <option value="3-5jt">Rp 3.000.000 - Rp 5.000.000</option>
+                    <option value=">5jt">&gt; Rp 5.000.000</option>
+                </select>
+            </div>
+        </div>
+        
+        <div id="tombolAksi" >
+            <div class="form-group">
+                <input type="submit" value="Simpan" class="tombol simpan">
+                <input type="reset" value="Batal" class="tombol reset">
+            </div>
+        </div>
+
+    </form>
+</section>
+
+</div>
+
+    <footer>
+        <p>Copyright &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
